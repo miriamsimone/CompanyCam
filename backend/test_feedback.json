@@ -1,0 +1,19 @@
+{
+  "photo_id": "472e00a0-df84-46b4-8023-b6871fd7d6ce",
+  "corrections": [
+    {
+      "detection_index": 0,
+      "corrected_damage_type": "missing_shingles",
+      "corrected_severity": "severe",
+      "notes": "Damage is more extensive than assessed"
+    }
+  ],
+  "additional_detections": [
+    {
+      "damage_type": "hail_damage",
+      "severity": "moderate",
+      "grid_location": {"row": 1, "col": 2},
+      "notes": "Hail damage visible in upper center"
+    }
+  ]
+}
