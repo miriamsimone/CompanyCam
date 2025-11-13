@@ -29,7 +29,9 @@ gcloud projects create $PROJECT_ID
 
 # Set billing (replace BILLING_ACCOUNT_ID with yours)
 # Find ID: gcloud billing accounts list
-gcloud billing projects link $PROJECT_ID --billing-account=BILLING_ACCOUNT_ID
+BILLING_ACCOUNT=$(gcloud beta billing accounts list --format="value(name)" --limit=1)
+  gcloud beta billing projects link companycam-demo --billing-account=$BILLING_ACCOUNT
+
 
 # Set as current project
 gcloud config set project $PROJECT_ID
