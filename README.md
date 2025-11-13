@@ -15,15 +15,33 @@ This application uses computer vision AI to analyze construction photos and prov
 
 ```
 companycam/
-├── frontend/              # React + TypeScript frontend application
+├── frontend/                   # React + TypeScript frontend application
 │   ├── src/
-│   │   ├── components/   # UI components
-│   │   ├── services/     # API client
-│   │   ├── types/        # TypeScript type definitions
-│   │   └── App.tsx       # Main application
+│   │   ├── components/        # UI components
+│   │   ├── services/          # API client
+│   │   ├── types/             # TypeScript type definitions
+│   │   └── App.tsx            # Main application
+│   ├── .env.production        # Production environment variables
 │   └── package.json
-├── TASKLIST_FRONTEND.md  # Frontend implementation checklist
-└── README.md             # This file
+├── backend/                    # FastAPI Python backend application
+│   ├── routers/               # API route handlers
+│   │   └── analysis.py        # Photo analysis endpoints
+│   ├── services/              # Core business logic
+│   │   ├── claude_vision.py   # Claude AI vision analysis
+│   │   └── report_generator.py # PDF report generation
+│   ├── models/                # Data models and schemas
+│   │   └── schemas.py         # Pydantic models
+│   ├── storage/               # Data persistence
+│   │   └── feedback_store.py  # Feedback storage
+│   ├── main.py                # FastAPI app entry point
+│   ├── Dockerfile             # Container configuration
+│   ├── cloudbuild.yaml        # Google Cloud Build config
+│   └── requirements.txt       # Python dependencies
+├── firebase.json              # Firebase Hosting configuration
+├── .firebaserc                # Firebase project settings
+├── DEPLOYMENT.md              # Deployment documentation
+├── TASKLIST_FRONTEND.md       # Frontend implementation checklist
+└── README.md                  # This file
 ```
 
 ## Features
